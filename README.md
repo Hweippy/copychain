@@ -32,4 +32,4 @@ Choose a profile, the base mints and the venues. Auto Markets does the rest, and
 
 Charts for each wallet, slot by slot:
 
-![Wallet sheet](assets/wallet-sheet.webp)
+<p align="center"><img src="assets/wallet-sheet.webp" alt="Wallet sheet" width="420"></p>
