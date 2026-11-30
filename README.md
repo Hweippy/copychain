@@ -6,7 +6,7 @@
 [![Discord](https://img.shields.io/badge/Discord_Community-2c2f33?logo=discord&logoColor=white&labelColor=7289da)](https://discord.gg/SCgdr3SYxr)
 [![Doc](https://img.shields.io/badge/Documentation-2c2f33?logo=gitbook&labelColor=2c6a8d&logoColor=white)](https://hweippy.gitbook.io/copychain)
 
-`copychain` is a Linux tool that allows you to copy Solana onchain trading sessions of **any** arbitrage wallet.
+`copychain` is the arbitrage trading terminal for Solana. Watch the live arbitrage market, copy the wallets that win, or let Auto Markets find the pools for you. One Linux binary, run from your browser.
 
 📘 Refer to [the full documentation](https://hweippy.gitbook.io/copychain) for detailed setup.
 
@@ -16,22 +16,20 @@
 
 💎 [Powered by Prism](https://github.com/Hweippy/prism-client-sdk), our onchain just-in-time routing engine.
 
-# Monitor. Copy. Profit.
-
-Follow specific arbitrage programs and wallets to spot hidden gems and replicate their success:
+# Monitor. Copy. Or let it trade.
 
 ```bash
-./copychain monitor configs/monitor.toml
+./copychain server
 ```
 
-![image](https://github.com/user-attachments/assets/8537bbe7-feec-428c-af70-f816ca5f67d1)
+Open the printed address in your browser and pair it with the token.
 
+![Terminal](assets/terminal.webp)
 
+Choose a profile, the base mints and the venues. Auto Markets does the rest, and Prism settles each route atomically:
 
-Track your sessions and stats in real time for instant insights:
+![Auto Markets](assets/auto-markets.webp)
 
-```bash
-./copychain copy configs/copy-config.toml
-```
+Charts for each wallet, slot by slot:
 
-![image](https://github.com/user-attachments/assets/e133a502-1b7c-43a0-812f-b02ee43d9abe)
+![Wallet sheet](assets/wallet-sheet.webp)
